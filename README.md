@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there.  👋
+
+Developer in training. Maybe someday an engineer.
 
 <!--
 **lu-is-Mario/lu-is-Mario** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
